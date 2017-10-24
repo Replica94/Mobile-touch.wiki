@@ -10,7 +10,7 @@ input available and enable the touch gestures only then. But this
 is not always the solution: sometimes the user has multiple input
 methods, such as a mouse and a touch screen, or the user may switch
 from touch input to mouse input on fly. A portable website should
-support both mouse and touch.
+support both mouse and touch. Touch input is more often used on mobile apps and games. These usually use multi-touch.
 ## How touch input differs from mouse input?
  - There can be multiple simultaneous touches
  - Mouse can be hovered over objects without "a press"
