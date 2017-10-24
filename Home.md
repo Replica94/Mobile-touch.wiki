@@ -43,3 +43,5 @@ for different touch based widgets.
 Typically one would use a library to handle touch based widgets
 unless you are building some application specific functionality
 e.g a drawing app, bouncing gnome simulator, HTML5 game...
+
+## [Useful libraries](https://github.com/bebraw/jswiki/wiki/Touch)
